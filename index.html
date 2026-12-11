@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101812">
+  <title>Полина Гулькова наконец-то в Северодвинске!</title>
+  <meta name="description" content="11 декабря 2026 года. Торжественная встреча Полины в Северодвинске. С любовью, Антон и Таня.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Полина Гулькова наконец-то в Северодвинске!">
+  <meta property="og:description" content="Внимание! Историческое событие. Торжественная встреча от Антона и Тани.">
+  <meta property="og:url" content="https://lol5892.github.io/polina-welcome/">
+  <meta property="og:image" content="https://lol5892.github.io/polina-welcome/assets/share.jpg">
+  <meta property="og:image:secure_url" content="https://lol5892.github.io/polina-welcome/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Красная дорожка и золотая надпись «Полина Гулькова наконец-то в Северодвинске»">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/carpet.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="welcome.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="К началу церемонии"><img src="assets/monogram.svg" alt="" width="42" height="42"><span>Северодвинск<br><b>11.12.2026</b></span></a>
+    <a class="nav-link" href="#program" hidden id="program-link">К программе вечера</a>
+    <button class="sound" id="sound" type="button" aria-pressed="false" aria-label="Включить звук" hidden><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span id="sound-label">Звук выключен</span></button>
+  </header>
+
+  <section class="hero" id="top" aria-labelledby="guest">
+    <div class="carpet" aria-hidden="true"></div>
+    <div class="hero-rim" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="headline-kicker"><span></span>Внимание! Историческое событие!<span></span></p>
+      <h1 id="guest"><span>Полина</span> <span>Гулькова</span></h1>
+      <p class="hero-subtitle">Наконец-то в Северодвинске</p>
+      <time datetime="2026-12-11">11 декабря 2026 года</time>
+      <div class="hero-action"><button class="button gold" id="start" type="button">Начать торжественную встречу</button><a class="button gold" id="continue" href="#program" hidden>Продолжить встречу</a></div>
+    </div>
+    <span class="hero-diamond" aria-hidden="true"></span>
+  </section>
+
+  <main id="program" hidden>
+    <section class="news section" id="news" aria-labelledby="news-title">
+      <div class="section-inner news-grid">
+        <div class="news-copy reveal">
+          <div class="editorial-line"><span class="on-air"><i></i> Экстренный выпуск</span><time datetime="2026-12-11">11.12.2026</time></div>
+          <h2 id="news-title" tabindex="-1">Срочные новости <em>Северодвинска</em></h2>
+          <p>Сегодня в Северодвинске произошло событие особой важности — Полина Гулькова наконец-то приехала в гости к Антону и Татьяне.</p>
+          <p>Принимающая сторона находится в состоянии повышенной радости. Бокалы подготовлены, мартини охлаждён, разговоры запланированы до неопределённого времени.</p>
+          <p>Местные жители в лице Антона и Татьяны официально заявляют: Полину здесь всегда ждут, любят и будут рады видеть снова.</p>
+        </div>
+        <figure class="news-photo reveal">
+          <img src="assets/shore.webp" width="1150" height="767" loading="lazy" decoding="async" alt="Зимняя панорама, вдохновлённая набережной острова Ягры у Белого моря">
+          <figcaption><span>Зимние Ягры</span><span>Белое море</span></figcaption>
+        </figure>
+      </div>
+      <div class="ticker">
+        <p class="sr-only">Полина приехала • Мартини готов • Настроение отличное • Вечер официально объявлен удачным</p>
+        <div class="ticker-track" id="ticker-track" aria-hidden="true">
+          <span>Полина приехала • Мартини готов • Настроение отличное • Вечер официально объявлен удачным •</span>
+          <span>Полина приехала • Мартини готов • Настроение отличное • Вечер официально объявлен удачным •</span>
+        </div>
+        <button id="ticker-toggle" type="button" aria-label="Остановить новостную строку" aria-pressed="false">Ⅱ</button>
+      </div>
+    </section>
+
+    <section class="stats section" aria-labelledby="stats-title">
+      <div class="section-inner">
+        <header class="section-heading reveal"><span class="eyebrow">По данным принимающей стороны</span><h2 id="stats-title">Статистика <em>визита</em></h2></header>
+        <dl class="stats-grid reveal" id="stats">
+          <div><dt>Радость от встречи</dt><dd class="count">100%</dd></div>
+          <div><dt>Уровень гостеприимства</dt><dd class="count">100%</dd></div>
+          <div><dt>Запас тем для разговоров</dt><dd class="infinity" aria-label="Бесконечность">∞</dd></div>
+          <div><dt>Готовность мартини</dt><dd class="count">100%</dd></div>
+          <div><dt>Вероятность того, что будем ждать снова</dt><dd class="count">100%</dd></div>
+          <div><dt>Уровень любви к Полине</dt><dd class="beyond">За пределами измерений</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="toast section" aria-labelledby="toast-title">
+      <div class="section-inner">
+        <header class="section-heading reveal"><span class="eyebrow">Три бокала. Один повод.</span><h2 id="toast-title">Первый <em>тост</em></h2></header>
+        <div class="bar reveal" id="bar">
+          <figure><img src="assets/martini.webp" alt="" width="380" height="540" loading="lazy"><figcaption>Антон</figcaption></figure>
+          <figure><img src="assets/martini.webp" alt="" width="380" height="540" loading="lazy"><figcaption>Таня</figcaption></figure>
+          <figure><img src="assets/martini.webp" alt="" width="380" height="540" loading="lazy"><figcaption>Полина</figcaption></figure>
+        </div>
+        <div class="toast-actions reveal">
+          <button class="button gold" id="toast" type="button">За встречу!</button>
+          <p class="toast-line" id="toast-line" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter section" aria-labelledby="letter-title">
+      <article class="letter-paper reveal">
+        <div class="letter-ornament" aria-hidden="true"><span></span>✦<span></span></div>
+        <h2 id="letter-title">Дорогая наша <em>Полина!</em></h2>
+        <p>Мы очень рады, что ты наконец-то приехала к нам в Северодвинск!</p>
+        <p>Спасибо тебе за то, что не забываешь нас, находишь время приезжать в гости и даришь нам возможность снова собраться вместе, поговорить обо всём на свете, посмеяться и просто хорошо провести время.</p>
+        <p>Мы очень ценим нашу дружбу и каждую нашу встречу.</p>
+        <p>Неважно, сколько времени проходит между нашими посиделками, — мы всегда рады тебя видеть.</p>
+        <p>Знай, что в Северодвинске тебя всегда ждут, тебе всегда рады и для тебя всегда найдётся место за нашим столом.</p>
+        <p>Мы тебя очень любим!</p>
+        <p>Спасибо, что ты у нас есть.</p>
+        <p class="letter-sign">С любовью, Антон и Таня.</p>
+        <p class="ps">P.S. Приезжай почаще. Мартини сам себя не выпьет!</p>
+      </article>
+    </section>
+
+    <section class="honors section" aria-labelledby="honors-title">
+      <div class="section-inner">
+        <header class="section-heading reveal"><h2 id="honors-title">Почётная <em>награда</em></h2></header>
+        <div class="honors-grid">
+          <article class="honor-card reveal" aria-labelledby="diploma-title">
+            <div class="medal-slot" aria-hidden="true"><div class="medal" id="medal"><span>✦</span></div></div>
+            <h3 id="diploma-title">Почётный гость <br>Северодвинска</h3>
+            <p class="recipient-caption">Награждается</p>
+            <p class="recipient">Полина Гулькова</p>
+            <p class="merit-title">За особые заслуги</p>
+            <ul>
+              <li>Сохранение дружбы на расстоянии.</li>
+              <li>Посещение Антона и Татьяны.</li>
+              <li>Создание прекрасного настроения.</li>
+              <li>Поддержание традиций дружеских посиделок.</li>
+              <li>Неоценимый вклад в совместное употребление мартини.</li>
+            </ul>
+            <p class="award-expiry">Награда является бессрочной и не подлежит отзыву.</p>
+            <div class="award-actions"><button class="button gold" id="award" type="button">Получить награду</button><a class="download" href="assets/diploma.png" download="Диплом Полины Гульковой.png">Сохранить диплом · PNG</a></div>
+            <span class="sr-only" id="award-status" aria-live="polite"></span>
+          </article>
+
+          <article class="vip reveal" aria-labelledby="vip-title">
+            <h3 id="vip-title">Бессрочное приглашение</h3>
+            <div class="vip-card">
+              <div class="vip-top"><span>Пожизненный VIP-пропуск</span><span aria-hidden="true">✦</span></div>
+              <p class="vip-name">Полина Гулькова</p>
+              <p class="vip-to">В гости к Антону и Татьяне</p>
+              <dl class="vip-details">
+                <div><dt>Город</dt><dd>Северодвинск</dd></div>
+                <div><dt>Количество посещений</dt><dd>Неограниченно</dd></div>
+                <div><dt>Срок действия</dt><dd>Бессрочно</dd></div>
+                <div><dt>Предварительная запись</dt><dd>Необязательна</dd></div>
+                <div><dt>Дресс-код</dt><dd>Хорошее настроение</dd></div>
+                <div><dt>Мартини</dt><dd>По желанию</dd></div>
+              </dl>
+            </div>
+            <a class="download" href="assets/vip.png" download="VIP-пропуск Полины Гульковой.png">Сохранить VIP-карту · PNG</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="finale section" id="finale">
+      <div class="finale-copy reveal">
+        <div class="letter-ornament" aria-hidden="true"><span></span>✦<span></span></div>
+        <h2>Как же хорошо, <em>что ты приехала!</em></h2>
+        <p class="final-love">Полина, мы тебя любим!</p>
+        <p class="final-sign">Твои Антон и Таня</p>
+        <button class="button gold" id="again" type="button">Ещё раз за встречу!</button>
+      </div>
+    </footer>
+  </main>
+  <audio id="music" src="assets/fanfare.mp3" preload="none" loop></audio>
+  <audio id="clink" src="assets/clink.mp3" preload="none"></audio>
+  <canvas id="effects" aria-hidden="true"></canvas>
+  <noscript><p class="no-script">Включи JavaScript, чтобы начать торжественную встречу.</p></noscript>
+</body>
+</html>
